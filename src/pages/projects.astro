@@ -1,0 +1,32 @@
+---
+import Base from "../layouts/Base.astro";
+import { projects } from "../data/site";
+---
+
+<Base
+  title="Projects"
+  description="Public work by Prasad Chinwal: a Laravel package for Microsoft Graph, a Box API package, Mailee, and Terra."
+>
+  <main id="content">
+    <header class="page-head">
+      <h1>Projects</h1>
+      <p class="deck">Four things shipped in public. Each one opens on GitHub.</p>
+    </header>
+    <section class="section">
+      <div class="entry-list">
+        {
+          projects.map((project) => (
+            <article class="entry">
+              <h2>{project.name}</h2>
+              <p>{project.summary}</p>
+              <p class="meta">{project.stack}</p>
+              <a href={project.href} rel="noreferrer">
+                View on GitHub
+              </a>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+  </main>
+</Base>

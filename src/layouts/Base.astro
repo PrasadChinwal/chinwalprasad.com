@@ -1,0 +1,126 @@
+---
+import "../styles/global.css";
+import DuskScene from "../components/DuskScene.astro";
+import DawnScene from "../components/DawnScene.astro";
+import { site, sections } from "../data/site";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = site.description } = Astro.props;
+const fullTitle = title === site.name ? title : `${title} — ${site.name}`;
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+
+function current(href: string) {
+  return path === href || path.startsWith(`${href}/`);
+}
+
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#070b14" />
+    <script is:inline>
+      (function () {
+        try {
+          var stored = localStorage.getItem("chinwal-theme");
+          var theme =
+            stored === "light" || stored === "dark"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: light)").matches
+                ? "light"
+                : "dark";
+          document.documentElement.dataset.theme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "light" ? "#eef3f8" : "#070b14");
+        } catch (e) {}
+      })();
+    </script>
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={path.startsWith("/notes/") ? "article" : "website"} />
+    <meta property="og:url" content={canonical} />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="shell wrap">
+      <header class="site-header">
+        <a class="wordmark" href="/">{site.name}</a>
+        <div class="header-end">
+          <nav class="site-nav" aria-label="Sections">
+            {
+              sections.map((item) => (
+                <a href={item.href} aria-current={current(item.href) ? "page" : undefined}>
+                  {item.label}
+                </a>
+              ))
+            }
+          </nav>
+          <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M16.5 13.2A6.4 6.4 0 0 1 10.8 4.8 6.6 6.6 0 1 0 19.2 14a6.3 6.3 0 0 1-2.7-.8Z"></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+      <DuskScene />
+      <DawnScene />
+      <slot />
+      <footer class="site-footer">
+        <span>{site.location}</span>
+        <a href={site.github}>GitHub</a>
+        <span>Notes in Markdown</span>
+      </footer>
+    </div>
+    <script is:inline>
+      (function () {
+        var root = document.documentElement;
+        var button = document.querySelector(".theme-toggle");
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (!button) return;
+
+        function apply(theme, persist) {
+          root.dataset.theme = theme;
+          button.setAttribute(
+            "aria-label",
+            theme === "dark" ? "Switch to light mode" : "Switch to dark mode",
+          );
+          if (meta) meta.setAttribute("content", theme === "light" ? "#eef3f8" : "#070b14");
+          if (persist) {
+            try {
+              localStorage.setItem("chinwal-theme", theme);
+            } catch (e) {}
+          }
+        }
+
+        apply(root.dataset.theme === "light" ? "light" : "dark", false);
+
+        button.addEventListener("click", function () {
+          apply(root.dataset.theme === "light" ? "dark" : "light", true);
+        });
+
+        window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", function (event) {
+          try {
+            if (localStorage.getItem("chinwal-theme")) return;
+          } catch (e) {}
+          apply(event.matches ? "light" : "dark", false);
+        });
+      })();
+    </script>
+  </body>
+</html>

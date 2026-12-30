@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T04:57:18.000Z",
+  "title": "Design System: chinwalprasad.com",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "#070b14",
+        "tonalRamp": [
+          "#090b0f",
+          "#1e2229",
+          "#353b46",
+          "#4f5561",
+          "#6b727e",
+          "#9298a6",
+          "#bfc4ce",
+          "#ebeff5"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Warm Ink",
+        "canonical": "#f4f1ea",
+        "tonalRamp": [
+          "#0c0b09",
+          "#23211e",
+          "#3d3a35",
+          "#58554f",
+          "#74716b",
+          "#9b9892",
+          "#c6c4bf",
+          "#f0eeeb"
+        ]
+      },
+      "body": {
+        "role": "neutral",
+        "displayName": "Body Mist",
+        "canonical": "#d5dbe8",
+        "tonalRamp": [
+          "#090b0f",
+          "#1f2228",
+          "#363a45",
+          "#505560",
+          "#6c727d",
+          "#9398a4",
+          "#c0c4cd",
+          "#eceef4"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#b7c0d1",
+        "tonalRamp": [
+          "#090b10",
+          "#1d222b",
+          "#333b48",
+          "#4e5564",
+          "#6a7281",
+          "#9099a9",
+          "#bec4d0",
+          "#eaeff7"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline Navy",
+        "canonical": "#243049",
+        "tonalRamp": [
+          "#070b14",
+          "#192132",
+          "#2e3a54",
+          "#485571",
+          "#63728e",
+          "#8999b7",
+          "#b9c4db",
+          "#e7effe"
+        ]
+      },
+      "name": {
+        "role": "secondary",
+        "displayName": "Periwinkle Name",
+        "canonical": "#9db4ff",
+        "tonalRamp": [
+          "#050820",
+          "#141d46",
+          "#263373",
+          "#3f5092",
+          "#596db2",
+          "#7f94dd",
+          "#b1c2f7",
+          "#e2eeff"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Rose Accent",
+        "canonical": "#ff5d9a",
+        "tonalRamp": [
+          "#240009",
+          "#4f001e",
+          "#800035",
+          "#a30050",
+          "#c7226c",
+          "#f55492",
+          "#ff9bbf",
+          "#ffd5eb"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Rose Hover",
+        "canonical": "#ff8ab6",
+        "tonalRamp": [
+          "#1e000b",
+          "#440022",
+          "#70003b",
+          "#912556",
+          "#b24572",
+          "#de6d99",
+          "#fba8c5",
+          "#ffddef"
+        ]
+      },
+      "code-bg": {
+        "role": "neutral",
+        "displayName": "Code Well",
+        "canonical": "#10182a",
+        "tonalRamp": [
+          "#080b12",
+          "#1b212f",
+          "#313a4f",
+          "#4b556b",
+          "#677288",
+          "#8d98b0",
+          "#bcc4d6",
+          "#e9effa"
+        ]
+      },
+      "sky-top": {
+        "role": "neutral",
+        "displayName": "Sky Top",
+        "canonical": "#0a1430",
+        "tonalRamp": [
+          "#060b16",
+          "#192135",
+          "#2d3959",
+          "#465576",
+          "#627194",
+          "#8898bd",
+          "#b8c4df",
+          "#e6efff"
+        ]
+      },
+      "sky-mid": {
+        "role": "neutral",
+        "displayName": "Sky Mid",
+        "canonical": "#16305c",
+        "tonalRamp": [
+          "#030b1b",
+          "#10213e",
+          "#1f3966",
+          "#395584",
+          "#5472a3",
+          "#7a99cd",
+          "#aec5eb",
+          "#e0f0ff"
+        ]
+      },
+      "sky-bottom": {
+        "role": "neutral",
+        "displayName": "Sky Bottom",
+        "canonical": "#1d3d72",
+        "tonalRamp": [
+          "#020a1e",
+          "#0c2042",
+          "#19396d",
+          "#33548c",
+          "#4f72ab",
+          "#7499d5",
+          "#aac6f2",
+          "#ddf0ff"
+        ]
+      },
+      "moon": {
+        "role": "neutral",
+        "displayName": "Moon",
+        "canonical": "#f4e7c8",
+        "tonalRamp": [
+          "#0f0b03",
+          "#282110",
+          "#44391f",
+          "#5f5439",
+          "#7c7055",
+          "#a3977a",
+          "#ccc3af",
+          "#f4eee0"
+        ]
+      },
+      "hill-far": {
+        "role": "neutral",
+        "displayName": "Hill Far",
+        "canonical": "#2a4a86",
+        "tonalRamp": [
+          "#020a1f",
+          "#0c2045",
+          "#193771",
+          "#335390",
+          "#4e71b0",
+          "#7398db",
+          "#aac5f6",
+          "#ddefff"
+        ]
+      },
+      "hill-mid": {
+        "role": "neutral",
+        "displayName": "Hill Mid",
+        "canonical": "#1b3564",
+        "tonalRamp": [
+          "#030a1c",
+          "#10213f",
+          "#1f3968",
+          "#385586",
+          "#5471a6",
+          "#7999d0",
+          "#aec5ed",
+          "#e0efff"
+        ]
+      },
+      "hill-near": {
+        "role": "neutral",
+        "displayName": "Hill Near",
+        "canonical": "#10203f",
+        "tonalRamp": [
+          "#050b17",
+          "#162137",
+          "#283a5b",
+          "#425578",
+          "#5e7297",
+          "#8399c0",
+          "#b5c5e1",
+          "#e4efff"
+        ]
+      },
+      "hill-close": {
+        "role": "neutral",
+        "displayName": "Hill Close",
+        "canonical": "#0b1528",
+        "tonalRamp": [
+          "#070b13",
+          "#1a2230",
+          "#2f3b50",
+          "#49566d",
+          "#65728a",
+          "#8b99b2",
+          "#bac5d7",
+          "#e8effb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home role heading, section page titles, essay title, and the 404 title."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Home section headings and the Work expertise heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project and note entry titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default page text, lede, and deck."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Note body copy at a 68ch measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Header section links."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Note code only, in the system monospace stack."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "dusk-in",
+        "value": "700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Dusk landscape entrance: opacity 0.35 to 1 and translateY 10px to 0. Runs only under prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "800px"
+      },
+      {
+        "name": "toc-rail",
+        "value": "1100px"
+      }
+    ],
+    "focus": {
+      "value": "2px solid #ff5d9a",
+      "offset": "3px"
+    }
+  },
+  "components": [
+    {
+      "name": "Wordmark",
+      "kind": "nav",
+      "refersTo": "wordmark",
+      "description": "Header home link with the public name in periwinkle.",
+      "html": "<a class=\"ds-wordmark\" href=\"/\">Prasad Chinwal</a>",
+      "css": ".ds-wordmark { color: #9db4ff; font-family: Figtree, ui-sans-serif, system-ui, sans-serif; font-weight: 700; font-size: 1.15rem; text-decoration: none; } .ds-wordmark:hover { color: #ff5d9a; } .ds-wordmark:focus-visible { outline: 2px solid #ff5d9a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Section Nav",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Work, Projects, and Notes links in the header.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Sections\"><a href=\"/work\">Work</a><a href=\"/projects\" aria-current=\"page\">Projects</a><a href=\"/notes\">Notes</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 22px; font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-nav a { color: #d5dbe8; text-decoration: none; font-size: 1rem; font-weight: 600; } .ds-nav a:hover, .ds-nav a[aria-current=\"page\"] { color: #ff5d9a; } .ds-nav a:focus-visible { outline: 2px solid #ff5d9a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Dusk Landscape",
+      "kind": "custom",
+      "description": "Original dusk sky, moon, stars, and stacked hills used as the opening band.",
+      "html": "<svg class=\"ds-dusk\" viewBox=\"0 0 1440 420\" preserveAspectRatio=\"xMidYMid slice\" aria-hidden=\"true\"><defs><linearGradient id=\"ds-dusk-sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1430\"></stop><stop offset=\"0.48\" stop-color=\"#16305c\"></stop><stop offset=\"1\" stop-color=\"#1d3d72\"></stop></linearGradient><clipPath id=\"ds-dusk-clip\"><path d=\"M0 0 H1440 V292 C1288 338 1164 248 980 286 C796 324 668 250 492 292 C316 334 168 268 0 312 Z\"></path></clipPath></defs><g clip-path=\"url(#ds-dusk-clip)\"><rect width=\"1440\" height=\"420\" fill=\"url(#ds-dusk-sky)\"></rect><circle cx=\"556\" cy=\"118\" r=\"1.6\" fill=\"#f4e7c8\" opacity=\"0.85\"></circle><circle cx=\"980\" cy=\"118\" r=\"28\" fill=\"#f4e7c8\"></circle><circle cx=\"990\" cy=\"110\" r=\"22\" fill=\"#fff6de\" opacity=\"0.35\"></circle><path fill=\"#2a4a86\" d=\"M0 148 C140 86 280 198 470 124 C660 50 820 176 1040 108 C1220 54 1330 138 1440 102 L1440 420 L0 420 Z\"></path><path fill=\"#1b3564\" d=\"M0 206 C190 150 350 248 590 184 C830 120 1010 236 1440 164 L1440 420 L0 420 Z\"></path><path fill=\"#10203f\" d=\"M0 258 C180 214 340 300 560 246 C780 192 980 292 1440 228 L1440 420 L0 420 Z\"></path><path fill=\"#0b1528\" d=\"M0 312 C168 268 316 334 492 292 C668 250 796 324 980 286 C1164 248 1288 338 1440 292 L1440 420 L0 420 Z\"></path></g></svg>",
+      "css": ".ds-dusk { display: block; width: 100%; height: 320px; background: #070b14; }"
+    },
+    {
+      "name": "Entry Row",
+      "kind": "custom",
+      "refersTo": "entry-title",
+      "description": "Hairline article row for a shipped project and its GitHub link.",
+      "html": "<article class=\"ds-entry\"><h3>Microsoft Graph</h3><p>A Laravel package for mail, calendars, users, photos, and attachments.</p><a href=\"https://github.com/PrasadChinwal/laravel-microsoft-graph\">View on GitHub</a></article>",
+      "css": ".ds-entry { padding: 28px 0; border-top: 1px solid #243049; border-bottom: 1px solid #243049; font-family: Figtree, ui-sans-serif, system-ui, sans-serif; background: #070b14; } .ds-entry h3 { margin: 0; font-size: 1.55rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; color: #f4f1ea; } .ds-entry p { margin: 10px 0 0; color: #d5dbe8; max-width: 42rem; } .ds-entry a { display: inline-block; margin-top: 12px; color: #f4f1ea; font-weight: 700; text-decoration: none; } .ds-entry a:hover { color: #ff5d9a; } .ds-entry a:focus-visible { outline: 2px solid #ff5d9a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Bold ink action link used for Read more, GitHub, and recovery paths.",
+      "html": "<a class=\"ds-text-link\" href=\"/notes/taskbook\">Read more</a>",
+      "css": ".ds-text-link { display: inline-block; color: #f4f1ea; font-weight: 700; text-decoration: none; font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-text-link:hover { color: #ff5d9a; } .ds-text-link:focus-visible { outline: 2px solid #ff5d9a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Home Rail",
+      "kind": "custom",
+      "description": "Sticky identity stack on the home page with role, place, and GitHub.",
+      "html": "<aside class=\"ds-rail\"><p>Lead Application Developer</p><p>University of Illinois Springfield</p><p>Information Technology Services</p><p>Springfield, Illinois</p><a href=\"https://github.com/PrasadChinwal\">GitHub</a></aside>",
+      "css": ".ds-rail { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-rail p { margin: 0; } .ds-rail p:first-child { color: #f4f1ea; font-weight: 700; } .ds-rail p + p { margin-top: 8px; color: #d5dbe8; } .ds-rail a { display: inline-block; margin-top: 16px; color: #f4f1ea; font-weight: 700; text-decoration: none; } .ds-rail a:hover { color: #ff5d9a; } .ds-rail a:focus-visible { outline: 2px solid #ff5d9a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Spec Row",
+      "kind": "custom",
+      "description": "Expertise definition row with a hairline rule.",
+      "html": "<div class=\"ds-spec\"><dt>Laravel</dt><dd>Applications and packages.</dd></div>",
+      "css": ".ds-spec { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1rem; padding: 16px 0; border-top: 1px solid #243049; font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-spec dt { font-weight: 700; color: #f4f1ea; } .ds-spec dd { margin: 0; color: #d5dbe8; }"
+    },
+    {
+      "name": "Table of Contents",
+      "kind": "nav",
+      "description": "Note contents list, inline below 1100px and railed above.",
+      "html": "<nav class=\"ds-toc\" aria-label=\"On this page\"><p>Table of contents</p><ul><li><a href=\"#install\">Install</a></li><li><a href=\"#why-it-fits\">Why it fits</a></li></ul></nav>",
+      "css": ".ds-toc { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-toc p { margin: 0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #ff5d9a; } .ds-toc ul { list-style: none; margin: 12px 0 0; padding: 0; } .ds-toc li + li { margin-top: 8px; } .ds-toc a { color: #d5dbe8; text-decoration: none; font-size: 0.95rem; } .ds-toc a:hover { color: #ff5d9a; } .ds-toc a:focus-visible { outline: 2px solid #ff5d9a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Site footer with place, GitHub, and the Markdown note line.",
+      "html": "<footer class=\"ds-footer\"><span>Springfield, Illinois</span><a href=\"https://github.com/PrasadChinwal\">GitHub</a><span>Notes in Markdown</span></footer>",
+      "css": ".ds-footer { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 28px 0 36px; border-top: 1px solid #243049; color: #b7c0d1; font-family: Figtree, ui-sans-serif, system-ui, sans-serif; font-size: 0.95rem; } .ds-footer a { color: #f4f1ea; font-weight: 700; text-decoration: none; } .ds-footer a:hover { color: #ff5d9a; } .ds-footer a:focus-visible { outline: 2px solid #ff5d9a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Code Block",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Fenced note code with hairline border and 16px radius.",
+      "html": "<pre class=\"ds-pre\"><code>npm install --global taskbook</code></pre>",
+      "css": ".ds-pre { margin: 0; padding: 1rem 1.05rem; overflow: auto; border: 1px solid #243049; border-radius: 16px; background: #10182a; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9rem; line-height: 1.55; color: #d5dbe8; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Dusk Column",
+    "overview": "chinwalprasad.com opens on a night navy field under an original dusk landscape: layered hills, a pale moon, and a few stars. The header sits on that sky with the name in periwinkle and Work, Projects, and Notes beside it. Below the hills, a centered reading column carries the campus role, the shipped projects, and the notes as article rows. Figtree sets every interface string. Rose is the interactive accent.\n\nThe system refuses the flat white template portfolio. There is one dark ground for every visitor, no card chrome around the work, and no second display face. Identity stays factual. Work, Projects, and Notes remain the sections. GitHub is the public outbound path from a project row and the only public contact.\n\nThe dusk landscape is site chrome, drawn in `DuskScene` and placed by the base layout on every page, including Work, Projects, Notes, the note reader, and 404. Home then splits the reading column from a short identity rail.",
+    "keyCharacteristics": [
+      "Night navy ground (`#070b14`) with warm ink (`#f4f1ea`), periwinkle name (`#9db4ff`), and rose accent (`#ff5d9a`)",
+      "Figtree throughout, self-hosted as latin and latin-ext woff2, weights 400–700",
+      "Original dusk landscape as a full-bleed band on every page",
+      "Centered column at most 1080px, with 32px side pad (20px at 800px and below)",
+      "Article-style project and note rows separated by hairlines, with GitHub and Read more as bold ink links",
+      "Header wordmark plus Work, Projects, and Notes; footer with place, GitHub, and “Notes in Markdown”"
+    ],
+    "rules": [
+      {
+        "name": "The Two Voices Rule",
+        "body": "Periwinkle Name belongs to the person in the header and the favicon. Rose Accent belongs to interaction: links, the current section, hover, and focus. Do not swap those roles.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ground Rule",
+        "body": "Night Ground is the only page field. The site ships one dark scheme for every visitor.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "Figtree is the interface face for wordmark, headings, body, nav, and notes. Monospace is reserved for code.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Night Rule",
+        "body": "Keep the page, rows, facts, specs, code blocks, and footer on Night Ground. Separate them with a 1px Hairline Navy line. Do not lift chrome with shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Night Ground (`#070b14`), Warm Ink (`#f4f1ea`), Periwinkle Name (`#9db4ff`), and Rose Accent (`#ff5d9a`) as the working palette.",
+      "Do set interface type in Figtree, with the self-hosted latin and latin-ext files.",
+      "Do keep the original dusk landscape as the opening band on every page.",
+      "Do keep the centered column at most 1080px and the 32px / 20px pad.",
+      "Do present projects and notes as hairline article rows, with GitHub as the project outbound link.",
+      "Do keep Work, Projects, and Notes in the header, with the current section in Rose Accent.",
+      "Do keep a 2px Rose Accent focus ring with 3px offset, and honor reduced motion on the dusk entrance.",
+      "Do keep GitHub as the only public contact."
+    ],
+    "donts": [
+      "Don't return to a white ground, Inter, or a light-scheme swap.",
+      "Don't copy joshwcomeau.com assets, fonts, illustrations, or source.",
+      "Don't introduce a display face other than Figtree for headings or the wordmark.",
+      "Don't use monospace as decoration outside code.",
+      "Don't box projects or notes in cards, or lift the page with shadows.",
+      "Don't invent claims, testimonials, metrics, or extra public contact beyond GitHub.",
+      "Don't replace Work, Projects, and Notes with a different information structure."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "1e9dd75565c6f16afe633ef72d8e0bf4e6b2ed4e456f01f0e316611ca4cd3a49"
+  }
+}

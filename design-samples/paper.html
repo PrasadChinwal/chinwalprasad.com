@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper — Prasad Chinwal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,450&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #e9e1d2;
+      color: #241c16;
+      font-family: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, p { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    ::selection { background: #8f3d2b; color: #f6f1e7; }
+
+    .page { max-width: 1040px; margin: 0 auto; padding: 1.75rem 1.5rem 1.5rem; }
+
+    .mast {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6d5e50;
+    }
+    h1 {
+      margin-top: 0.85rem;
+      font-family: Newsreader, "Iowan Old Style", Palatino, Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(3.4rem, 7vw, 5.4rem);
+      letter-spacing: -0.03em;
+      line-height: 0.9;
+    }
+    .standfirst {
+      margin-top: 0.7rem;
+      max-width: 38rem;
+      font-family: Newsreader, Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 400;
+      line-height: 1.35;
+      color: #3a3028;
+    }
+    .rules { margin-top: 1.1rem; }
+    .rules i, .rules b {
+      display: block;
+      border: 0;
+      background: #241c16;
+    }
+    .rules b { height: 3px; }
+    .rules i { height: 1px; margin-top: 4px; }
+
+    .spread {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 2.75rem;
+      padding: 1.35rem 0 1.2rem;
+    }
+    .label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6d5e50;
+    }
+    .spread h2 {
+      margin-top: 0.4rem;
+      font-family: Newsreader, Georgia, serif;
+      font-weight: 500;
+      font-size: 1.7rem;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .spread .job { margin-top: 0.35rem; color: #3a3028; }
+    .spread .blurb { margin-top: 0.75rem; max-width: 24rem; color: #3a3028; }
+    .expertise {
+      margin-top: 1.15rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid #d3c6b2;
+      color: #3a3028;
+    }
+    .expertise strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6d5e50;
+    }
+
+    .feature a:hover h2 { text-decoration: underline; text-underline-offset: 0.12em; }
+    .dateline {
+      margin-top: 0.45rem;
+      font-size: 0.85rem;
+      color: #8f3d2b;
+    }
+    .excerpt {
+      margin-top: 0.7rem;
+      max-width: 36rem;
+      font-family: Newsreader, Georgia, serif;
+      font-size: 1.12rem;
+      line-height: 1.45;
+      color: #3a3028;
+    }
+    .more { margin-top: 1.15rem; border-top: 1px solid #d3c6b2; }
+    .more a {
+      display: grid;
+      grid-template-columns: 6.2rem 1fr;
+      gap: 0.75rem;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid #d3c6b2;
+    }
+    .more a:hover span { text-decoration: underline; text-underline-offset: 0.14em; }
+    .more time { color: #6d5e50; font-size: 0.85rem; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+      border-top: 2px solid #241c16;
+      padding-top: 0.9rem;
+    }
+    .projects h3 {
+      margin-top: 0.35rem;
+      font-family: Newsreader, Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+    .projects a:hover h3 { text-decoration: underline; text-underline-offset: 0.12em; }
+    .projects p { margin-top: 0.3rem; font-size: 0.88rem; color: #3a3028; }
+
+    .switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.1rem;
+      margin-top: 1.4rem;
+      font-size: 0.75rem;
+      color: #6d5e50;
+    }
+    .switch a:hover, .switch .here { color: #241c16; }
+
+    @media (max-width: 860px) {
+      .spread, .projects { grid-template-columns: 1fr; }
+      .mast { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="mast">
+        <a href="index.html">chinwalprasad.com</a>
+        <span>Springfield, Illinois</span>
+        <span>Notes &amp; software</span>
+      </p>
+      <h1>Prasad Chinwal</h1>
+      <p class="standfirst">Lead application developer at the University of Illinois Springfield. I build Laravel services and Vue interfaces, and I write the occasional note when a problem is worth keeping.</p>
+      <div class="rules" aria-hidden="true"><b></b><i></i></div>
+    </header>
+
+    <div class="spread">
+      <section id="work">
+        <p class="label">Work</p>
+        <h2>University of Illinois Springfield</h2>
+        <p class="job">Information Technology Services</p>
+        <p class="blurb">Campus applications and the integrations that hold them together.</p>
+        <p class="expertise"><strong>Expertise</strong> Laravel, PHP, Vue, TypeScript, Swift, Python, Docker, Filament</p>
+      </section>
+
+      <section id="writing">
+        <p class="label">Writing</p>
+        <article class="feature">
+          <a href="https://github.com/PrasadChinwal/articles/blob/main/laravel-eloquent.md">
+            <h2>Laravel Eloquent introduction</h2>
+            <p class="dateline">July 11, 2020</p>
+            <p class="excerpt">Eloquent is Laravel’s Active Record layer. Each model maps to a table, and the everyday work is creating, reading, updating, and deleting through that model.</p>
+          </a>
+        </article>
+        <div class="more">
+          <a href="https://github.com/PrasadChinwal/articles/blob/main/vuetify-required-if.md">
+            <time datetime="2020-07-12">Jul 12, 2020</time>
+            <span>Required If in Vuetify</span>
+          </a>
+          <a href="https://github.com/PrasadChinwal/articles/blob/main/taskbook.md">
+            <time datetime="2020-05-23">May 23, 2020</time>
+            <span>Taskbook</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <section class="projects" id="projects">
+      <a href="https://github.com/PrasadChinwal/laravel-microsoft-graph">
+        <p class="label">Laravel</p>
+        <h3>Microsoft Graph</h3>
+        <p>Mail, calendars, users, and files.</p>
+      </a>
+      <a href="https://github.com/PrasadChinwal/mailee">
+        <p class="label">macOS</p>
+        <h3>Mailee</h3>
+        <p>Trap SMTP mail while developing.</p>
+      </a>
+      <a href="https://github.com/PrasadChinwal/box">
+        <p class="label">PHP</p>
+        <h3>Box</h3>
+        <p>A package for the Box API.</p>
+      </a>
+      <a href="https://github.com/PrasadChinwal/Terra">
+        <p class="label">SwiftUI</p>
+        <h3>Terra</h3>
+        <p>A geography quiz in MVVM.</p>
+      </a>
+    </section>
+
+    <nav class="switch" aria-label="Design directions">
+      <a href="index.html">All directions</a>
+      <a href="serif.html">1 Serif</a>
+      <a href="ledger.html">2 Ledger</a>
+      <span class="here">3 Paper</span>
+      <a href="rail.html">4 Rail</a>
+    </nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ledger — Prasad Chinwal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #10110e;
+      color: #eceae4;
+      font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, p { margin: 0; }
+    ::selection { background: #e0b15a; color: #10110e; }
+
+    .page { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem 1.5rem; }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      min-height: 3.25rem;
+      border-bottom: 1px solid #2a2c26;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.02em;
+      color: #b4b0a6;
+    }
+    .top nav { display: flex; gap: 1.15rem; }
+    .top a:hover { color: #eceae4; }
+    .mark { color: #e0b15a; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr;
+      gap: 2.5rem;
+      padding: 2rem 0 1.75rem;
+    }
+    .eyebrow {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.75rem;
+      color: #e0b15a;
+    }
+    h1 {
+      margin-top: 0.45rem;
+      font-weight: 500;
+      font-size: clamp(3rem, 6vw, 4.6rem);
+      letter-spacing: -0.045em;
+      line-height: 0.92;
+    }
+    .lede {
+      max-width: 36rem;
+      margin-top: 1rem;
+      color: #c8c4ba;
+      font-size: 1.05rem;
+    }
+    .now-label {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8f8b82;
+    }
+    .now h2 {
+      margin-top: 0.55rem;
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+    }
+    .now p { margin-top: 0.45rem; color: #c8c4ba; font-size: 0.95rem; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.98rem;
+    }
+    caption {
+      caption-side: top;
+      text-align: left;
+      padding-bottom: 0.65rem;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8f8b82;
+    }
+    th, td {
+      text-align: left;
+      font-weight: 400;
+      padding: 0.72rem 0.75rem 0.72rem 0;
+      border-top: 1px solid #2a2c26;
+      vertical-align: baseline;
+    }
+    th {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8f8b82;
+    }
+    td.num, td.stack {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.8rem;
+      color: #b4b0a6;
+      white-space: nowrap;
+    }
+    tbody tr:hover td { color: #fff; }
+    tbody a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+    td.what { color: #c8c4ba; }
+
+    .lower {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      margin-top: 1.75rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid #2a2c26;
+    }
+    .expertise {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.7rem;
+    }
+    .expertise span {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.78rem;
+      color: #eceae4;
+      border: 1px solid #2a2c26;
+      padding: 0.28rem 0.5rem;
+    }
+    .writing { margin-top: 0.15rem; }
+    .writing a {
+      display: grid;
+      grid-template-columns: 6.5rem 1fr;
+      gap: 0.75rem;
+      padding: 0.42rem 0;
+    }
+    .writing a:hover span { text-decoration: underline; text-underline-offset: 0.15em; }
+    .writing time {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.75rem;
+      color: #8f8b82;
+    }
+
+    .switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.1rem;
+      margin-top: 1.75rem;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      color: #8f8b82;
+    }
+    .switch a:hover, .switch .here { color: #eceae4; }
+
+    @media (max-width: 860px) {
+      .intro, .lower { grid-template-columns: 1fr; gap: 1.5rem; }
+      .top { align-items: flex-start; flex-direction: column; padding: 0.8rem 0; }
+      thead { display: none; }
+      table, tbody, tr, td, caption { display: block; width: 100%; }
+      tr { padding: 0.75rem 0; border-top: 1px solid #2a2c26; }
+      td { border: 0; padding: 0.08rem 0; }
+      td.what { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="top">
+      <a href="index.html"><span class="mark">PC</span> &nbsp; Prasad Chinwal</a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
+      </nav>
+    </div>
+
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Full-stack · Springfield, Illinois</p>
+        <h1>Prasad Chinwal</h1>
+        <p class="lede">I build full-stack software at the University of Illinois Springfield — Laravel and PHP on the server, Vue and TypeScript in the browser — and I keep notes on the work.</p>
+      </div>
+      <div class="now" id="work">
+        <p class="now-label">Now</p>
+        <h2>Lead Application Developer</h2>
+        <p>University of Illinois Springfield, Information Technology Services.<br>Campus applications and the integrations that hold them together.</p>
+      </div>
+    </section>
+
+    <table id="projects">
+      <caption>Selected projects</caption>
+      <thead>
+        <tr>
+          <th scope="col">No.</th>
+          <th scope="col">Name</th>
+          <th scope="col">What it is</th>
+          <th scope="col">Stack</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">01</td>
+          <td><a href="https://github.com/PrasadChinwal/laravel-microsoft-graph">Microsoft Graph</a></td>
+          <td class="what">Laravel package for mail, calendars, users, and files</td>
+          <td class="stack">PHP</td>
+        </tr>
+        <tr>
+          <td class="num">02</td>
+          <td><a href="https://github.com/PrasadChinwal/mailee">Mailee</a></td>
+          <td class="what">macOS app for trapping SMTP mail in development</td>
+          <td class="stack">Swift</td>
+        </tr>
+        <tr>
+          <td class="num">03</td>
+          <td><a href="https://github.com/PrasadChinwal/box">Box</a></td>
+          <td class="what">PHP package for the Box API</td>
+          <td class="stack">PHP</td>
+        </tr>
+        <tr>
+          <td class="num">04</td>
+          <td><a href="https://github.com/PrasadChinwal/Terra">Terra</a></td>
+          <td class="what">SwiftUI geography quiz, built with MVVM</td>
+          <td class="stack">Swift</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="lower">
+      <section>
+        <p class="now-label">Expertise</p>
+        <div class="expertise">
+          <span>Laravel</span><span>PHP</span><span>Vue</span><span>TypeScript</span>
+          <span>Swift</span><span>Python</span><span>Docker</span><span>Filament</span>
+        </div>
+      </section>
+      <section id="writing">
+        <p class="now-label">Writing</p>
+        <div class="writing">
+          <a href="https://github.com/PrasadChinwal/articles/blob/main/laravel-eloquent.md">
+            <time datetime="2020-07-11">Jul 11, 2020</time>
+            <span>Laravel Eloquent introduction</span>
+          </a>
+          <a href="https://github.com/PrasadChinwal/articles/blob/main/vuetify-required-if.md">
+            <time datetime="2020-07-12">Jul 12, 2020</time>
+            <span>Required If in Vuetify</span>
+          </a>
+          <a href="https://github.com/PrasadChinwal/articles/blob/main/taskbook.md">
+            <time datetime="2020-05-23">May 23, 2020</time>
+            <span>Taskbook</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <nav class="switch" aria-label="Design directions">
+      <a href="index.html">All directions</a>
+      <a href="serif.html">1 Serif</a>
+      <span class="here">2 Ledger</span>
+      <a href="paper.html">3 Paper</a>
+      <a href="rail.html">4 Rail</a>
+    </nav>
+  </div>
+</body>
+</html>

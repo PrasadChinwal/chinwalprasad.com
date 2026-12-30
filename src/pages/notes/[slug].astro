@@ -1,0 +1,68 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { formatDate, readingMinutes } from "../../data/site";
+
+export async function getStaticPaths() {
+  const notes = await getCollection("notes", ({ data }) => !data.draft);
+  return notes.map((note) => ({
+    params: { slug: note.id },
+    props: { note },
+  }));
+}
+
+const { note } = Astro.props;
+const { Content, headings } = await render(note);
+const minutes = readingMinutes(note.body ?? "");
+const sections = headings.filter((heading) => heading.depth === 2);
+---
+
+<Base title={note.data.title} description={note.data.description}>
+  <main class:list={["essay-grid", sections.length > 0 && "has-toc"]} id="content">
+    <article class="essay">
+      <a class="back" href="/notes">All notes</a>
+      <p class="meta">
+        <time datetime={note.data.published.toISOString().slice(0, 10)}>
+          {formatDate(note.data.published)}
+        </time>
+        {" · "}
+        {note.data.tags.join(" · ")}
+        {" · "}
+        {minutes} min
+      </p>
+      <h1>{note.data.title}</h1>
+      <p class="deck">{note.data.description}</p>
+      {
+        sections.length > 0 && (
+          <nav class="toc toc-inline" aria-label="On this page">
+            <p>Table of contents</p>
+            <ul>
+              {sections.map((heading) => (
+                <li>
+                  <a href={`#${heading.slug}`}>{heading.text}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )
+      }
+      <div class="prose">
+        <Content />
+      </div>
+    </article>
+    {
+      sections.length > 0 && (
+        <aside class="toc toc-rail">
+          <p>Table of contents</p>
+          <ul>
+            {sections.map((heading) => (
+              <li>
+                <a href={`#${heading.slug}`}>{heading.text}</a>
+              </li>
+            ))}
+          </ul>
+        </aside>
+      )
+    }
+  </main>
+</Base>

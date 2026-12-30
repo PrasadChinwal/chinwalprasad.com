@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+import { expertise, facts } from "../data/site";
+---
+
+<Base
+  title="Work"
+  description="Lead Application Developer at the University of Illinois Springfield. Laravel, PHP, Vue, and the integrations around them."
+>
+  <main id="content">
+    <header class="page-head">
+      <h1>Work</h1>
+      <p class="deck">
+        Lead application developer at the University of Illinois Springfield. Campus applications,
+        and the integrations that hold them together.
+      </p>
+    </header>
+    <dl class="facts">
+      {
+        facts.map((fact) => (
+          <div>
+            <dt>{fact.term}</dt>
+            <dd>{fact.detail}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <section class="section" aria-labelledby="expertise">
+      <h2 id="expertise">Expertise</h2>
+      <dl class="specs">
+        {
+          expertise.map(([name, detail]) => (
+            <div>
+              <dt>{name}</dt>
+              {detail && <dd>{detail}</dd>}
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+  </main>
+</Base>

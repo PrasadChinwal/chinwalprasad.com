@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Serif — Prasad Chinwal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #f3f1eb;
+      color: #1b1916;
+      font-family: Figtree, "Avenir Next", ui-sans-serif, system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, p { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    ::selection { background: #1b1916; color: #f3f1eb; }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.5rem 1.75rem 2rem;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1.5rem;
+      padding-bottom: 1.25rem;
+    }
+    .brand {
+      font-size: 0.92rem;
+      font-weight: 560;
+      letter-spacing: -0.01em;
+    }
+    nav { display: flex; gap: 1.25rem; }
+    nav a {
+      font-size: 0.92rem;
+      color: #5f5a53;
+    }
+    nav a:hover { color: #1b1916; }
+
+    .hero { padding: 1.25rem 0 1.75rem; }
+    .kicker {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #6e685f;
+    }
+    h1 {
+      margin-top: 0.45rem;
+      font-family: Fraunces, "Iowan Old Style", Palatino, Georgia, serif;
+      font-weight: 560;
+      font-size: clamp(4.4rem, 9vw, 7.4rem);
+      font-optical-sizing: auto;
+      letter-spacing: -0.04em;
+      line-height: 0.86;
+    }
+    .lede {
+      max-width: 38rem;
+      margin-top: 1.35rem;
+      font-size: 1.125rem;
+      line-height: 1.45;
+      color: #2c2925;
+    }
+    .where {
+      margin-top: 0.7rem;
+      color: #6e685f;
+      font-size: 0.95rem;
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 0.95fr;
+      gap: 2.5rem;
+      border-top: 1px solid #ddd8ce;
+      padding-top: 1.35rem;
+    }
+    h2 {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #6e685f;
+    }
+    .role {
+      margin-top: 0.85rem;
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 560;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .org {
+      margin-top: 0.35rem;
+      font-size: 0.95rem;
+      color: #3c3833;
+    }
+    .blurb {
+      margin-top: 0.7rem;
+      color: #3c3833;
+      font-size: 0.95rem;
+      max-width: 22rem;
+    }
+    .stack {
+      margin-top: 1.15rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e4dfd6;
+      color: #3c3833;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .stack strong {
+      display: block;
+      margin-bottom: 0.2rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #6e685f;
+    }
+
+    .projects li + li,
+    .writing li + li { margin-top: 0.95rem; }
+    .projects a, .writing a { display: block; }
+    .projects h3, .writing h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+    .projects a:hover h3, .writing a:hover h3 {
+      text-decoration: underline;
+      text-underline-offset: 0.16em;
+    }
+    .kind, time {
+      display: block;
+      margin-top: 0.12rem;
+      font-size: 0.84rem;
+      color: #6e685f;
+    }
+    .writing time { font-variant-numeric: tabular-nums; }
+
+    .switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.1rem;
+      margin-top: 2.5rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid #ddd8ce;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      color: #6e685f;
+    }
+    .switch a:hover { color: #1b1916; }
+    .switch .here { color: #1b1916; }
+
+    @media (max-width: 860px) {
+      h1 { font-size: 4.2rem; }
+      .columns { grid-template-columns: 1fr; gap: 1.75rem; }
+      header { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="brand" href="index.html">Prasad Chinwal</a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <p class="kicker">Full-stack software</p>
+      <h1>Prasad<br>Chinwal</h1>
+      <p class="lede">I build full-stack software at the University of Illinois Springfield — Laravel and PHP on the server, Vue and TypeScript in the browser — and I keep notes on the work.</p>
+      <p class="where">Lead Application Developer · Springfield, Illinois</p>
+    </section>
+
+    <div class="columns">
+      <section id="work">
+        <h2>Work</h2>
+        <p class="role">University of Illinois Springfield</p>
+        <p class="org">Information Technology Services</p>
+        <p class="blurb">Campus applications and the integrations that hold them together.</p>
+        <p class="stack"><strong>Expertise</strong> Laravel, PHP, Vue, TypeScript, Swift, Python, Docker, Filament</p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <ul class="projects">
+          <li>
+            <a href="https://github.com/PrasadChinwal/laravel-microsoft-graph">
+              <h3>Microsoft Graph</h3>
+              <span class="kind">Laravel package for mail, calendars, users, and files</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/PrasadChinwal/mailee">
+              <h3>Mailee</h3>
+              <span class="kind">macOS app for trapping SMTP mail in development</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/PrasadChinwal/box">
+              <h3>Box</h3>
+              <span class="kind">PHP package for the Box API</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/PrasadChinwal/Terra">
+              <h3>Terra</h3>
+              <span class="kind">SwiftUI geography quiz, built with MVVM</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="writing">
+        <h2>Writing</h2>
+        <ul class="writing">
+          <li>
+            <a href="https://github.com/PrasadChinwal/articles/blob/main/laravel-eloquent.md">
+              <h3>Laravel Eloquent introduction</h3>
+              <time datetime="2020-07-11">July 11, 2020</time>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/PrasadChinwal/articles/blob/main/vuetify-required-if.md">
+              <h3>Required If in Vuetify</h3>
+              <time datetime="2020-07-12">July 12, 2020</time>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/PrasadChinwal/articles/blob/main/taskbook.md">
+              <h3>Taskbook</h3>
+              <time datetime="2020-05-23">May 23, 2020</time>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <nav class="switch" aria-label="Design directions">
+      <a href="index.html">All directions</a>
+      <span class="here">1 Serif</span>
+      <a href="ledger.html">2 Ledger</a>
+      <a href="paper.html">3 Paper</a>
+      <a href="rail.html">4 Rail</a>
+    </nav>
+  </div>
+</body>
+</html>
